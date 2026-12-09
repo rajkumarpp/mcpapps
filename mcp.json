@@ -1,0 +1,13 @@
+//Move this file into .vscode folder so we can start the MCP server from VS Code
+
+{
+  "servers": {
+    "student-management": {
+      "type": "stdio",
+      "command": "C:\\Learning\\pythonlearning\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Learning\\pythonlearning\\mcpapps\\studentmcp\\server.py"
+      ]
+    }
+  }
+}
